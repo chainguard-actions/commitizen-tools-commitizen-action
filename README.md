@@ -6,9 +6,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| 0.27.1 | [`0.27.1`](https://github.com/chainguard-actions/commitizen-tools-commitizen-action/tree/0.27.1) | [`338bbd8`](https://github.com/commitizen-tools/commitizen-action/commit/338bbd841b75aaee6bf5340e1fa12f6ab58ff9ff) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| 0.27.1 | [`0.27.1`](https://github.com/chainguard-actions/commitizen-tools-commitizen-action/tree/0.27.1) | [`338bbd8`](https://github.com/commitizen-tools/commitizen-action/commit/338bbd841b75aaee6bf5340e1fa12f6ab58ff9ff) | [`HARDENING.md`](https://github.com/chainguard-actions/commitizen-tools-commitizen-action/blob/0.27.1/HARDENING.md) |
 
 ## Privacy
 
